@@ -31,8 +31,8 @@ If you want to disable the silent cron and use a dedicated cron page, follow the
 
 2. On the General tab, scroll down to the "Disable Silent Cron" section and turn it on.
 
-3. You'll need to set up a cron job to access the dedicated cron page. Use the following example cron job as a reference, but remember to replace "http://bio.test" with your actual site address, including the protocol (either "http" or "https"):
+3. You'll need to set up a cron job to access the dedicated cron page. Use the following example cron job as a reference, but remember to replace "http://pages.jeffjola.com" with your actual site address, including the protocol (either "http" or "https"):
 
    Example Cron Job:
    ```bash
-   * * * * * curl -sS http://your-site-address/cron-page
+   * * * * * curl -sS http://pages.jeffjola.com/cron
