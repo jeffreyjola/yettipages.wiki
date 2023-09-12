@@ -12,4 +12,11 @@ Onboarding resources:
 | [Accounts](./04-accounts.md) | Accounts you will need access to |
 
 
-# LOL
+# Requirements
+Before installing the script, make sure you satisfy all of the conditions listed below. Use of an Apache server is highly recommended for this script.
+PHP 8 and above.
+PDO, Mbstring, Intl, Fileinfo, OpenSSL, GD, Curl, Imagick, and Zip are examples of extensions.
+MySQL: MySQL 5.6 and above.
+Mod_rewrite on Apache.
+Nginx hasn't been tested.
+These requirements are also stated on your admin panel and during script installation. 
